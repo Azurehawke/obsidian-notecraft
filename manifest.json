@@ -1,0 +1,10 @@
+{
+  "id": "notecraft",
+  "name": "NoteCraft",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Open and edit NoteCraft notebooks inside Obsidian.",
+  "author": "Azurehawke",
+  "authorUrl": "https://github.com/Azurehawke",
+  "isDesktopOnly": false
+}
