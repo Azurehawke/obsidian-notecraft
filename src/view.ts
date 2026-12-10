@@ -13,6 +13,8 @@ export const HOOK_NAME = "__notecraftPlaygroundFiles";
 // Runs before the app: the app reads `globalThis.playgroundFiles`. Each wrapper is an async function
 // of the iframe's own realm, so the promises the app receives are its own.
 const PREAMBLE = `
+// The app skips its Welcome notebook here: the vault's NoteCraft folder is the notebook.
+globalThis.notecraftObsidian = true;
 globalThis.playgroundFiles = {
   files: async (prefix) => await parent.${HOOK_NAME}.files(prefix),
   read: async (path) => new Uint8Array(await parent.${HOOK_NAME}.read(path)),
