@@ -1,0 +1,46 @@
+/* NoteCraft page view: source on the left, sandboxed preview on the right. */
+.notecraft-page {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 0;
+}
+.notecraft-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border-bottom: 1px solid var(--background-modifier-border);
+  font-size: var(--font-ui-small);
+  color: var(--text-muted);
+}
+.notecraft-bar span {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.notecraft-panes {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+}
+.notecraft-source {
+  flex: 1 1 50%;
+  min-width: 0;
+  resize: none;
+  border: none;
+  border-right: 1px solid var(--background-modifier-border);
+  border-radius: 0;
+  font-family: var(--font-monospace);
+  font-size: var(--font-ui-small);
+  padding: 10px;
+  background: var(--background-primary);
+  color: var(--text-normal);
+}
+.notecraft-preview {
+  flex: 1 1 50%;
+  min-width: 0;
+  border: none;
+  background: #fff;
+}
